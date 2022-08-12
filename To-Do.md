@@ -1,0 +1,1 @@
+1. Standardize minigame script names
